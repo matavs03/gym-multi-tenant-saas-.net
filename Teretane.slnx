@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Teretane.API/Teretane.API.csproj" />
+  <Project Path="Teretane.Application/Teretane.Application.csproj" />
+  <Project Path="Teretane.Domain/Teretane.Domain.csproj" />
+  <Project Path="Teretane.Infrastructure/Teretane.Infrastructure.csproj" />
+</Solution>
